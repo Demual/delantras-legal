@@ -32,13 +32,13 @@ nav a { margin-inline-end: 0.6rem; }
 <main>
 <nav><a href="./">Delantrás · Privacy / Privacidad</a></nav>
 <h1>Informativa sulla privacy di Delantrás</h1>
-<p>Ultimo aggiornamento: 24 novembre 2026</p>
-<p>Delantrás è un'app di JR Soft (di seguito «noi») per scattare foto e girare video con il telefono: con la fotocamera anteriore e quella posteriore insieme (o una dopo l'altra), con controlli manuali e come fotocamera per selfie, con filtri e ritocco.</p>
+<p>Ultimo aggiornamento: 18 dicembre 2026</p>
+<p>Delantrás è un'app di JR Soft (di seguito «noi») per scattare foto e girare video con il telefono: con la fotocamera anteriore e quella posteriore insieme (o una dopo l'altra), con controlli manuali e come fotocamera per selfie, con filtri e ritocco. In «Le tue foto» puoi anche modificare le tue foto (ritagliare, luce e colore e <strong>cambiare o togliere lo sfondo</strong>).</p>
 <h2>1. In sintesi</h2>
 <ul>
 <li><strong>Le tue foto e i tuoi video restano sul tuo telefono.</strong> Non ci sono account né registrazione, e non abbiamo alcun server che riceva le tue foto, i tuoi video o qualsiasi cosa tu faccia nell'app.</li>
-<li><strong>Il tuo viso non lascia il telefono.</strong> Il ritocco, lo scatto con il sorriso e la sfocatura dello sfondo analizzano l'immagine sul telefono stesso, senza salvare i dati del tuo viso e senza identificare nessuno (sezione 4).</li>
-<li>Queste tre funzioni usano <strong>librerie di Google</strong> che inviano a Google statistiche tecniche. Per questo si attivano solo se lo accetti tu, e puoi cambiarlo quando vuoi (sezione 4).</li>
+<li><strong>I volti non lasciano il telefono.</strong> Il ritocco, il sorriso e lo sfondo analizzano l'immagine sul telefono stesso, senza identificare nessuno (sezione 4).</li>
+<li>Queste funzioni usano <strong>librerie di Google</strong> che inviano a Google statistiche tecniche. Per questo si attivano solo se lo accetti tu, e puoi cambiarlo quando vuoi (sezione 4).</li>
 <li>L'app mostra <strong>annunci di Google AdMob</strong>, solo in «Le tue foto». Per farlo, l'SDK di Google raccoglie per conto proprio alcuni dati del dispositivo (sezione 6).</li>
 <li>L'app <strong>non ha l'autorizzazione alla posizione</strong> e non registra dove scatti le foto. Solo l'SDK degli annunci deduce una posizione approssimativa dall'indirizzo IP (sezione 6).</li>
 <li>Non usiamo alcuno strumento di analisi <strong>nostro</strong>.</li>
@@ -51,7 +51,10 @@ nav a { margin-inline-end: 0.6rem; }
 <tr><td>Le foto e i video che fai</td><td>Solo sul tuo telefono, nella galleria (cartella <code>DCIM/Delantras</code>)</td><td>Far funzionare l'app: scattare, salvare e mostrarti le tue foto e i tuoi video</td></tr>
 <tr><td>Le due foto o i due video originali di ogni foto o video doppio</td><td>Solo sul tuo telefono, nella cartella privata dell'app (e, se attivi «Originali della doppia nella galleria», anche in <code>DCIM/Delantras/Originales</code>)</td><td>Poter ricomporre la doppia in seguito in «Le tue foto». Puoi eliminarli in <em>Impostazioni → Privacy</em></td></tr>
 <tr><td>Audio dei video</td><td>All'interno del video stesso, sul tuo telefono</td><td>Registrare video con l'audio</td></tr>
-<tr><td>Immagine della fotocamera mentre usi il ritocco, il sorriso o la sfocatura dello sfondo</td><td>Viene analizzata nella memoria del telefono, fotogramma per fotogramma, e non viene salvata</td><td>Applicare il ritocco, inquadrare, scattare quando sorridi e separarti dallo sfondo (sezione 4)</td></tr>
+<tr><td>Immagine della fotocamera o della foto che modifichi, mentre usi il ritocco, il sorriso o lo sfondo</td><td>Viene analizzata nella memoria del telefono (quella della fotocamera, fotogramma per fotogramma) e non viene salvata</td><td>Applicare il ritocco, inquadrare, scattare quando sorridi e separare le persone dallo sfondo (sezione 4)</td></tr>
+<tr><td>Copie che salvi dall'editor</td><td>Nella tua galleria (<code>DCIM/Delantras</code>), come una nuova foto; la foto originale non viene toccata</td><td>Salvare la tua modifica</td></tr>
+<tr><td>Ricetta di ogni copia: le regolazioni e lo sfondo scelto (un colore, una sfumatura o nessuno sfondo)</td><td>Solo sul tuo telefono, nella cartella privata dell'app; non viene copiata quando cambi telefono</td><td>Poter modificare di nuovo la copia partendo dall'originale</td></tr>
+<tr><td>Foto che scegli con il selettore di foto di Android (come sfondo)</td><td>L'app riceve solo quella foto e la usa nella memoria del telefono; non la salva a parte né la invia</td><td>Usarla come sfondo</td></tr>
 <tr><td>Testo del gobbo</td><td>Solo sul tuo telefono</td><td>Mostrartelo mentre registri</td></tr>
 <tr><td>Impostazioni (flash, filtri, modalità Pro, ritocco, le tue scelte sulla privacy…)</td><td>Solo sul tuo telefono</td><td>Ricordare le tue preferenze</td></tr>
 <tr><td>Paese della scheda SIM o, se non c'è, quello delle lingue del sistema</td><td>Viene letto sul telefono, senza autorizzazioni speciali, e non ne esce</td><td>Mostrare in «Altre app di JR Soft» solo le app disponibili nel tuo paese</td></tr>
@@ -66,21 +69,23 @@ nav a { margin-inline-end: 0.6rem; }
 <li><strong>Archiviazione:</strong> solo su Android 8 e 9, per salvare nella galleria. Da Android 10 non serve.</li>
 <li><strong>ID pubblicità:</strong> lo usa l'SDK degli annunci (sezione 6).</li>
 </ul>
-<p>L'app <strong>non chiede</strong> autorizzazioni per la posizione, i contatti né per la lettura delle tue foto: «Le tue foto» mostra solo ciò che hai fatto con Delantrás.</p>
-<h2>4. Fotocamera per selfie: ritocco, sorriso e sfocatura dello sfondo</h2>
-<p><strong>Tutto viene elaborato sul telefono.</strong> Il ritocco (pelle, luce e ombre sotto gli occhi), lo scatto al sorriso e la sfocatura dello sfondo analizzano l'immagine della fotocamera <strong>solo sul tuo telefono</strong>, fotogramma per fotogramma e in memoria.</p>
+<p>L'app <strong>non chiede</strong> autorizzazioni per la posizione, i contatti né per la lettura delle tue foto. «Le tue foto» mostra solo ciò che hai fatto con Delantrás. Quando vuoi usare un'altra foto come sfondo, la scegli tu con il selettore di foto di Android, e l'app riceve solo quella foto.</p>
+<h2>4. Volti e sagoma: ritocco, sorriso e sfondo</h2>
+<p><strong>Tutto viene elaborato sul telefono.</strong> Il ritocco (pelle, luce e ombre sotto gli occhi), lo scatto al sorriso e la sfocatura dello sfondo analizzano l'immagine della fotocamera <strong>solo sul tuo telefono</strong>, fotogramma per fotogramma e in memoria. In «Le tue foto», l'editor può <strong>cambiare o togliere lo sfondo</strong> di una foto già scattata (calcola la sagoma delle persone).</p>
 <p><strong>Punti del viso e sagoma.</strong> Per posizionare il ritocco e inquadrare, l'app individua alcuni punti del viso (il contorno, gli occhi e la bocca). Per la sfocatura, calcola la sagoma della persona.</p>
 <ul>
-<li><strong>Non vengono salvati</strong>: vengono scartati a ogni fotogramma.</li>
+<li><strong>Non vengono salvati</strong>: vengono scartati a ogni fotogramma o alla fine.</li>
 <li><strong>Non vengono usati per identificare nessuno</strong> né confrontati con altri volti.</li>
 <li><strong>Non si deducono</strong> il sesso, l'età, l'origine né le emozioni di nessuno.</li>
 <li>Il sorriso viene rilevato solo per scattare la foto.</li>
+<li>Se nella foto ci sono altre persone, viene analizzata anche la loro sagoma, solo sul telefono e solo per ciò che chiedi tu.</li>
 </ul>
-<p><strong>Non viene inviato nulla.</strong> Né le tue foto, né i tuoi video, né l'immagine della fotocamera, né i punti del tuo viso, né la tua sagoma vengono inviati a JR Soft o a chiunque altro.</p>
+<p><strong>Non viene inviato nulla.</strong> Né le tue foto, né i tuoi video, né l'immagine della fotocamera, né i punti dei volti, né le sagome vengono inviati a JR Soft o a chiunque altro.</p>
+<p>Se condividi foto di altre persone, in particolare di minori, assicurati di poterlo fare.</p>
 <p><strong>Librerie di Google.</strong> Queste funzioni usano due librerie di Google LLC che arrivano sul tuo telefono con Google Play services:</p>
 <ul>
 <li><strong>ML Kit</strong> (rilevamento dei volti). Se il suo modello non è ancora sul tuo telefono, Google Play services lo scarica la prima volta che usi il ritocco o il sorriso, dopo «Attiva».</li>
-<li><strong>LiteRT</strong> (il motore che esegue il modello della sagoma, <code>selfie_segmenter</code>, incluso nell'app). Se non è ancora sul tuo telefono, Google Play services scarica LiteRT la prima volta che usi la sfocatura dello sfondo.</li>
+<li><strong>LiteRT</strong> (il motore che esegue il modello della sagoma, <code>selfie_segmenter</code>, incluso nell'app). Se non è ancora sul tuo telefono, Google Play services scarica LiteRT la prima volta che usi la sfocatura o il cambio di sfondo.</li>
 </ul>
 <p>Google Play services fa parte del sistema del telefono e può avere già questi componenti o scaricarli per conto proprio, perché li usano anche altre app e funzioni del telefono. Questi download non dipendono da Delantrás: l'app non usa nessuna di queste librerie finché non scegli «Attiva».</p>
 <p>Le immagini vengono elaborate sul telefono e <strong>non vengono inviate a Google</strong>. Però, quando le usi, queste librerie inviano a Google, in forma cifrata:</p>
@@ -97,13 +102,13 @@ nav a { margin-inline-end: 0.6rem; }
 <li>LiteRT in Google Play services: <a href="https://developers.google.com/edge/litert/android/play_services">https://developers.google.com/edge/litert/android/play_services</a></li>
 <li>Informativa sulla privacy di Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
-<p><strong>La tua scelta.</strong> La prima volta che usi una di queste funzioni, l'app ti spiega tutto questo e ti chiede cosa vuoi fare. Con «Attiva», le librerie vengono caricate. Con «Non ora», non vengono caricate, quelle tre funzioni restano spente e il resto della fotocamera funziona allo stesso modo. Puoi cambiarlo quando vuoi in <em>Impostazioni → Privacy → Ritocco, sorriso e sfondo</em>.</p>
+<p><strong>La tua scelta.</strong> La prima volta che usi una di queste funzioni, l'app ti spiega tutto questo e ti chiede cosa vuoi fare. Con «Attiva», le librerie vengono caricate. Con «Non ora», non vengono caricate, quelle funzioni restano spente e il resto dell'app funziona allo stesso modo. Puoi cambiarlo quando vuoi in <em>Impostazioni → Privacy → Volti e sfondo</em>.</p>
 <p><strong>Effetti del produttore.</strong> Alcuni telefoni offrono i propri effetti della fotocamera (Notte, HDR, Ritratto o Ritocco del viso). Quando li scegli, li applica il software della fotocamera del tuo telefono, sul telefono stesso, non le librerie di Google.</p>
 <h2>5. Base giuridica</h2>
 <ul>
-<li><strong>Esecuzione del servizio che richiedi</strong> (art. 6.1.b del GDPR): scattare e salvare le tue foto e i tuoi video, registrare l'audio dei video, applicare i filtri e il ritocco e analizzare l'immagine sul telefono per le funzioni che scegli, tutto sul tuo telefono.</li>
+<li><strong>Esecuzione del servizio che richiedi</strong> (art. 6.1.b del GDPR): scattare e salvare le tue foto e i tuoi video, registrare l'audio dei video, applicare i filtri e il ritocco, modificare le tue foto, cambiarne lo sfondo e analizzare l'immagine sul telefono per le funzioni che scegli, tutto sul tuo telefono.</li>
 <li><strong>Consenso</strong> (art. 6.1.a del GDPR e art. 22.2 della Ley 34/2002, LSSI-CE, la legge spagnola sui servizi della società dell'informazione e sul commercio elettronico):<ul>
-<li>per le statistiche tecniche che le librerie di Google inviano quando usi il ritocco, il sorriso o la sfocatura dello sfondo (sezione 4);</li>
+<li>per le statistiche tecniche che le librerie di Google inviano quando usi il ritocco, il sorriso o lo sfondo (sezione 4);</li>
 <li>perché l'SDK degli annunci salvi o legga informazioni sul tuo telefono e per mostrarti <strong>pubblicità personalizzata</strong>. Questo consenso viene richiesto con il modulo di Google nello Spazio economico europeo, nel Regno Unito e in Svizzera. Se non lo dai, Google può mostrarti annunci limitati, non personalizzati. Per misurarli e prevenire le frodi, Google e i suoi partner si basano sul loro legittimo interesse, a cui puoi opporti in quello stesso modulo.</li>
 </ul></li>
 <li><strong>Legittimo interesse</strong> (art. 6.1.f del GDPR): rispondere alle email che ci mandi.</li>
@@ -127,7 +132,7 @@ nav a { margin-inline-end: 0.6rem; }
 <p>La nostra email è fornita da Google (Gmail), con le stesse garanzie.</p>
 <h2>8. Come revocare il consenso e controllare i tuoi dati</h2>
 <ul>
-<li><strong>Ritocco, sorriso e sfocatura dello sfondo</strong>: in <em>Impostazioni → Privacy → Ritocco, sorriso e sfondo</em>. Se lo spegni, le librerie di Google non vengono più usate e quelle funzioni si spengono. Ciò che fosse già stato inviato viene trattato da Google secondo la sua informativa.</li>
+<li><strong>Ritocco, sorriso e sfondo</strong>: in <em>Impostazioni → Privacy → Volti e sfondo</em>. Se lo spegni, le librerie di Google non vengono più usate e quelle funzioni si spengono. Ciò che fosse già stato inviato viene trattato da Google secondo la sua informativa.</li>
 <li><strong>Annunci</strong>: nell'app, <em>Impostazioni → Privacy → Opzioni di privacy degli annunci</em> (compare dove la legge lo richiede: SEE, Regno Unito, Svizzera e alcuni stati degli USA). Lì puoi revocare il consenso od opporti al legittimo interesse, con la stessa facilità con cui l'hai dato. Puoi anche reimpostare o eliminare l'ID pubblicità nelle impostazioni Google del tuo telefono.</li>
 <li><strong>Microfono e fotocamera</strong>: puoi togliere l'autorizzazione all'app nelle impostazioni di Android.</li>
 <li><strong>Le tue foto e i tuoi video</strong>: eliminali da «Le tue foto» o dalla galleria. Gli originali delle doppie si eliminano in <em>Impostazioni → Privacy</em> o disinstallando l'app. Le foto e i video della galleria non vengono eliminati quando disinstalli l'app.</li>
@@ -136,13 +141,14 @@ nav a { margin-inline-end: 0.6rem; }
 <p>Il backup di Android nel cloud (quello del tuo account Google) è disattivato per i dati di questa app: non ne viene caricato nessuno. Android salva invece nel tuo account l'elenco delle app che avevi installato, per poterle reinstallare, ma quell'elenco lo gestisce Google e non contiene dati dell'app. Le tue foto e i tuoi video sono nella galleria del telefono, non dentro l'app (sezione 2).</p>
 <p>Se, configurando un nuovo telefono, copi i tuoi dati direttamente da quello vecchio, con o senza cavo, le tue impostazioni dell'app possono passare al nuovo telefono. Questo trasferimento lo richiedi tu e lo esegue Android, con il suo strumento o con quello del produttore del telefono e alle proprie condizioni. Secondo la documentazione di Android, va da un telefono all'altro senza passare da alcun server. In nessun caso passa dai nostri: JR Soft non riceve alcun dato.</p>
 <p>Che avvenga dipende dalla versione di Android e dal produttore (su Android 8 o versioni precedenti non avviene), quindi non possiamo garantirlo. Se configuri il nuovo telefono dal backup del tuo account Google, senza quello vecchio, i dati di questa app non tornano, perché non sono in quel backup.</p>
-<p>Non viene trasferito ciò che serve solo sul vecchio telefono: gli originali delle doppie, gli identificatori degli SDK e le tue scelte sugli annunci e sulle librerie di Google della sezione 4. Sul nuovo telefono, l'app te lo chiederà di nuovo.</p>
+<p>Non viene trasferito ciò che serve solo sul vecchio telefono: gli originali delle doppie, le ricette dell'editor, gli identificatori degli SDK e le tue scelte sugli annunci e sulle librerie di Google della sezione 4. Sul nuovo telefono, l'app te lo chiederà di nuovo.</p>
 <h2>10. Minori</h2>
 <p>L'app non è rivolta ai minori di 16 anni. Gli annunci personalizzati e le statistiche delle librerie di Google richiedono un consenso che i minori di quell'età non possono dare da soli nell'UE (art. 8 del GDPR; 14 anni in Spagna, art. 7 della LOPDGDD, la legge organica spagnola sulla protezione dei dati personali e la garanzia dei diritti digitali).</p>
 <h2>11. Conservazione</h2>
 <ul>
 <li>Le tue foto, i tuoi video e le tue impostazioni restano sul tuo telefono finché non li elimini o non disinstalli l'app (le foto e i video della galleria restano lì anche se la disinstalli).</li>
-<li>L'immagine della fotocamera, i punti del viso e la sagoma non vengono conservati: vengono scartati a ogni fotogramma.</li>
+<li>Le ricette dell'editor, finché non elimini la copia o non disinstalli l'app.</li>
+<li>L'immagine della fotocamera, la foto che scegli con il selettore, i punti del viso e la sagoma non vengono conservati: vengono scartati a ogni fotogramma o alla fine.</li>
 <li>Le email che ci mandi, per il tempo necessario a risponderti e, al massimo, un anno dall'ultima risposta.</li>
 <li>I dati raccolti dagli SDK e dalle librerie di Google vengono conservati secondo l'informativa di Google.</li>
 </ul>
@@ -150,7 +156,7 @@ nav a { margin-inline-end: 0.6rem; }
 <p>Puoi esercitare i diritti di accesso, rettifica, cancellazione, opposizione, limitazione e portabilità scrivendoci. Puoi anche revocare in qualsiasi momento i consensi che hai dato, come spiegato nella sezione 8; la revoca non pregiudica il trattamento effettuato prima. Poiché non riceviamo le tue foto né i tuoi video, la maggior parte di essi la eserciti direttamente sul tuo telefono (vedere, eliminare o condividere ciò che hai fatto). Per i dati raccolti dai suoi SDK e dalle sue librerie, Google ti risponde su <a href="https://myaccount.google.com">https://myaccount.google.com</a> e <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
 <p>Se ritieni che non abbiamo trattato correttamente i tuoi dati, puoi presentare reclamo all'Agencia Española de Protección de Datos (l'autorità spagnola per la protezione dei dati, www.aepd.es) o all'autorità per la protezione dei dati del paese in cui vivi, lavori o in cui si è verificato il problema.</p>
 <h2>13. Residenti negli USA</h2>
-<p>Se vivi in uno stato degli USA con una propria legge sulla privacy (per esempio California, Colorado, Connecticut, Texas o Virginia), hai diritto a chiedere che i tuoi dati personali non vengano venduti né condivisi per la pubblicità mirata. Puoi farlo nell'app: <em>Impostazioni → Privacy → Opzioni di privacy degli annunci</em> → «Don't sell or share my data». Da quel momento vedrai solo annunci non personalizzati. L'app non invia dati sensibili a nessuno: le tue foto, i tuoi video e i dati del tuo viso restano sul tuo telefono. Per gli annunci, l'SDK di Google usa identificatori del dispositivo e una posizione approssimativa (a livello di città). Per qualsiasi altra richiesta sui tuoi dati, scrivici a <a href="mailto:demual@gmail.com">demual@gmail.com</a>.</p>
+<p>Se vivi in uno stato degli USA con una propria legge sulla privacy (per esempio California, Colorado, Connecticut, Texas o Virginia), hai diritto a chiedere che i tuoi dati personali non vengano venduti né condivisi per la pubblicità mirata. Puoi farlo nell'app: <em>Impostazioni → Privacy → Opzioni di privacy degli annunci</em> → «Don't sell or share my data». Da quel momento vedrai solo annunci non personalizzati. L'app non invia dati sensibili a nessuno: le tue foto, i tuoi video e i dati dei volti restano sul tuo telefono. Per gli annunci, l'SDK di Google usa identificatori del dispositivo e una posizione approssimativa (a livello di città). Per qualsiasi altra richiesta sui tuoi dati, scrivici a <a href="mailto:demual@gmail.com">demual@gmail.com</a>.</p>
 <h2>14. Modifiche</h2>
 <p>Se questa informativa cambia, lo indicheremo nelle note di versione dell'app su Google Play e cambieremo la data in alto. Se una nuova funzione avrà bisogno di dati che oggi non si usano (per esempio, salvare la posizione nelle foto), te lo spiegheremo nell'app prima di attivarla e lo aggiungeremo qui.</p>
 <h2>15. Titolare del trattamento e contatti</h2>
